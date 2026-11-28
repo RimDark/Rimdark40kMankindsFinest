@@ -17,4 +17,13 @@ public class CompChapterColor : CompMultiColor
         DrawColorTwo = ModSettings?.chapterColorTwo ?? DrawColorTwo;
         DrawColorThree = ModSettings?.chapterColorThree ?? DrawColorThree;
     }
+
+    //Going back to the base texture from an alternate form resets the colours; keep the chapter colours then too.
+    public override void SetDefaultColors()
+    {
+        base.SetDefaultColors();
+        DrawColor = ModSettings?.chapterColorOne ?? DrawColor;
+        DrawColorTwo = ModSettings?.chapterColorTwo ?? DrawColorTwo;
+        DrawColorThree = ModSettings?.chapterColorThree ?? DrawColorThree;
+    }
 }
