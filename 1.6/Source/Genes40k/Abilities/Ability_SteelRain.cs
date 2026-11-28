@@ -61,6 +61,46 @@ public class Ability_SteelRain : VEF.Abilities.Ability
         }
     }
 
+    // The faction is hidden and only generated with the world, so it is missing in saves
+    // where the mod was added later or where another mod controlled faction generation.
+    protected static Faction GetOrCreateFaction(FactionDef factionDef)
+    {
+        var faction = Find.FactionManager.FirstFactionOfDef(factionDef);
+        if (faction != null)
+        {
+            return faction;
+        }
+
+        FactionGenerator.CreateFactionAndAddToManager(factionDef);
+        faction = Find.FactionManager.FirstFactionOfDef(factionDef);
+        if (faction == null)
+        {
+            return null;
+        }
+
+        // Start out with the same stance towards everyone as the player has
+        foreach (var other in Find.FactionManager.AllFactionsListForReading)
+        {
+            if (other == faction || other.IsPlayer)
+            {
+                continue;
+            }
+
+            var playerRelation = Faction.OfPlayer.RelationWith(other, true);
+            if (playerRelation == null)
+            {
+                continue;
+            }
+
+            faction.SetRelation(new FactionRelation(other, playerRelation.kind)
+            {
+                baseGoodwill = playerRelation.baseGoodwill,
+            });
+        }
+
+        return faction;
+    }
+
     protected virtual void SpawnSkyfaller(List<IntVec3> cellsToSpawn)
     {
         if (defMod.fromFaction == null)
@@ -68,10 +108,11 @@ public class Ability_SteelRain : VEF.Abilities.Ability
             return;
         }
         
-        var faction = Find.FactionManager.FirstFactionOfDef(defMod.fromFaction);
+        var faction = GetOrCreateFaction(defMod.fromFaction);
 
         if (faction == null)
         {
+            Log.Error($"[Mankind's Finest] {def.defName}: could not find or create faction {defMod.fromFaction.defName}, no drop pods were spawned.");
             return;
         }
 

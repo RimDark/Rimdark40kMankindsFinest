@@ -92,7 +92,8 @@ public class Dialog_ChangeFlagColour : Window
             }, Core40kUtils.ThreeColourPreview(modSettings.CustomPreset.primaryColour, modSettings.CustomPreset.secondaryColour, modSettings.CustomPreset.tertiaryColour, 3), Color.white);
             
             list.Add(customMenuOption);
-            foreach (var colour in chapterColours.Where(ccd => ccd.relatedChapterGene != null))
+            //One entry per chapter: other mods may add more presets for the same chapter gene (for their own armour).
+            foreach (var colour in chapterColours.Where(ccd => ccd.relatedChapterGene != null && Genes40kUtils.ChapterColourFor(ccd.relatedChapterGene) == ccd))
             {
                 var menuOption = new FloatMenuOption(colour.label.CapitalizeFirst(), delegate
                 {
