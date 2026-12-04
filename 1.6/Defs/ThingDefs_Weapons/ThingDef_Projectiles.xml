@@ -28,7 +28,7 @@
         <label>Standard Bolt</label>
         <description>A standard gyrojet-stabilized, mass-reactive round that penetrates armor and detonates inside the target.</description>
         <thingClass>Bullet</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/Standard_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/Standard/Standard_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRound</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -53,7 +53,7 @@
         <label>Metal Storm Bolt</label>
         <description>Specialized ammunition designed to devastate large groups of lightly armored enemies. It detonates mid-air, scattering sharp shrapnel that tears through flesh and light armor, clears vegetation, and saturates enemy positions.\n\nNot suitable for hunting, for obvious reasons.</description>
         <thingClass>VEF.Weapons.Projectile_Shrapnel</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/MetalStorm_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/MetalStorm/MetalStorm_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRoundMS</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -83,7 +83,7 @@
         <defName>BEWH_BolterShrapnel</defName>
         <label>Metal Storm Shrapnel</label>
         <thingClass>Projectile_Explosive</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/MetalStorm_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/MetalStorm/MetalStorm_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/MsShrapnel</texPath>
             <graphicClass>Graphic_Random</graphicClass>
@@ -111,7 +111,7 @@
         <label>Inferno Bolt</label>
         <description>Specialized ammunition designed to immolate its targets. The dense core of the standard bolt is replaced with an oxy-phosphorous gel, derived from promethium.</description>
         <thingClass>Projectile_Explosive</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/Inferno_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/Inferno/Inferno_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRoundINF</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -139,7 +139,7 @@
         <label>bolt - Kraken</label>
         <description>???</description>
         <thingClass>Projectile_Explosive</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/Kraken_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/Kraken/Kraken_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRound</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -169,7 +169,7 @@
         <label>bolt - Tempest</label>
         <description>???</description>
         <thingClass>Projectile_Explosive</thingClass>
-        <uiIconPath>Things/Ammo/Bolter/Tempest_Small</uiIconPath>
+        <uiIconPath>Things/Ammo/Bolter/Tempest/Tempest_Small_a</uiIconPath>
         <graphicData>
             <texPath>Things/Projectiles/BEWH_BolterRound</texPath>
             <graphicClass>Graphic_Single</graphicClass>
