@@ -26,7 +26,7 @@ public class CompAbilityEffect_Remembrance : CompAbilityEffect
             
         Need_Food foodNeed;
         if(pawn.TryGetNeed(foodNeed)) {
-            foodNeed += 0.05f
+            foodNeed.CurLevelPercentage += 0.05f
         }
         corpse.Strip();
         corpse.Destroy();
