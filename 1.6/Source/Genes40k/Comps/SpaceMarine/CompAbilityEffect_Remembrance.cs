@@ -24,10 +24,10 @@ public class CompAbilityEffect_Remembrance : CompAbilityEffect
             pawnSkill.Learn(xpToGive);
         }
             
-        Need_Food foodNeed;
-        if(pawn.TryGetNeed(foodNeed)) {
+        if(pawn.TryGetNeed(out Need_Food foodNeed)) {
             foodNeed.CurLevelPercentage += 0.05f
         }
+        
         corpse.Strip();
         corpse.Destroy();
     }
