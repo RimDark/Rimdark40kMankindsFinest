@@ -21,13 +21,13 @@
         </appliesTo>
         <drawData>
             <dataSouth>
-                <layer>30</layer>
+                <layer>29</layer>
             </dataSouth>
             <dataEast>
-                <layer>30</layer>
+                <layer>29</layer>
             </dataEast>
             <dataWest>
-                <layer>30</layer>
+                <layer>29</layer>
             </dataWest>
         </drawData>
         <shaderType>Cutout</shaderType>
