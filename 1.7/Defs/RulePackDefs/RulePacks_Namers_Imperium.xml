@@ -11,11 +11,6 @@
 	    <li>ImperiumFirstFemale->Rimdark/Names/ImperiumFirst_Female</li>
         <li>ImperiumLast->Rimdark/Names/ImperiumLast</li>
       </rulesFiles>
-	  <rulesStrings>
-        <li>ImperiumFirstMale->[ImperiumFirst_Male]</li>
-        <li>ImperiumFirstFemale->[ImperiumFirst_Female]</li>
-        <li>ImperiumLast->[ImperiumLast]</li>
-      </rulesStrings>
 	  </rulePack>
   </RulePackDef>
 

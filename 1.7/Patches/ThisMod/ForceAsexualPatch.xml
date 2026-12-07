@@ -2,12 +2,13 @@
 <Patch>
 
     <!-- ===== Thunder Warrior ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Force Thunder Warriors to be asexual:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Thunder Warriors to be asexual</label>
+        <tooltip>Gives every pawn with the proto-ossmodula gene the asexual trait, so all Thunder Warriors are asexual. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceAsexual_ThunderWarriors</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>50</order>
         <operations>
             <li Class="PatchOperationAdd">
                 <xpath>Defs/GeneDef[defName = "BEWH_ProtoOssmodula"]</xpath>
@@ -23,12 +24,13 @@
     </Operation>
 
     <!-- ===== Space Marine ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Force Space Marines to be asexual:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Space Marines to be asexual</label>
+        <tooltip>Gives every pawn with the ossmodula gene the asexual trait, so all Space Marines are asexual. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceAsexual_SpaceMarines</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>51</order>
         <operations>
             <li Class="PatchOperationAdd">
                 <xpath>Defs/GeneDef[defName = "BEWH_Ossmodula"]</xpath>
@@ -44,15 +46,38 @@
     </Operation>
 
     <!-- ===== Custodes ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Force Custodes to be asexual:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Custodes to be asexual</label>
+        <tooltip>Gives every pawn with the atlas morphogen gene the asexual trait, so all Custodes are asexual. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceAsexual_Custodes</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>52</order>
         <operations>
             <li Class="PatchOperationAdd">
                 <xpath>Defs/GeneDef[defName = "BEWH_AtlasMorphogen"]</xpath>
+                <value>
+                    <forcedTraits>
+                        <li>
+                            <def>Asexual</def>
+                        </li>
+                    </forcedTraits>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
+    <!-- ===== Primarch ===== -->
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Primarchs to be asexual</label>
+        <tooltip>Gives every pawn with the immortis gland gene the asexual trait, so all Primarchs are asexual. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceAsexual_Primarchs</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>53</order>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/GeneDef[defName = "BEWH_ImmortisGland"]</xpath>
                 <value>
                     <forcedTraits>
                         <li>

@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-    <!-- ===== TOGGLABLE PATCH ===== -->
+    <!-- ===== MOD OPTION ===== -->
 
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Remove Gene Size Increase:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Remove gene size increase</label>
+        <tooltip>Removes the body size increase from the ossmodula, magnificat, atlas morphogen and immortis gland genes, so pawns with those genes stay the size of a baseline human. Requires a restart.</tooltip>
+        <id>BEWH_MF_RemoveGeneSizeIncrease</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>10</order>
         <operations>
 
             <li Class="PatchOperationRemove">

@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Reduce psyker mood debuff:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Reduce psyker mood debuff</label>
+        <tooltip>Halves the mood penalty psykers get from their psyker level: -1 for Iota, -2 for Epsilon, -4 for Delta, -7 for Beta and -11 for Alpha, instead of -2, -4, -8, -14 and -22. Requires a restart.</tooltip>
+        <id>BEWH_MF_ReducePsykerMoodDebuff</id>
+        <category>BEWH_MankindsFinest_OptionsGameplay</category>
+        <order>10</order>
         <operations>
             <li Class="PatchOperationReplace">
                 <xpath>Defs/ThoughtDef[defName = "BEWH_IotaPsyker"]/stages</xpath>

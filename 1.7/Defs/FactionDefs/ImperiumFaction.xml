@@ -53,7 +53,7 @@
 
 
         <allowedCultures>
-            <li MayRequire="Ludeon.RimWorld.Ideology">BEWH_ImperiumCulture</li>
+            <li>BEWH_ImperiumCulture</li>
         </allowedCultures>
 
         <fixedIdeo MayRequire="Ludeon.RimWorld.Ideology">true</fixedIdeo>

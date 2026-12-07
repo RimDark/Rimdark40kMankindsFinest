@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sections of the patch options page (ModSettingsFramework, part of the Vanilla Expanded Framework).
+     modSettingsName keeps that page apart from the mod's own settings page in the list. -->
+<Defs>
+
+    <ModSettingsFramework.ModOptionCategoryDef>
+        <defName>BEWH_MankindsFinest_OptionsBodies</defName>
+        <label>Bodies and reproduction</label>
+        <modSettingsName>RimDark 40k - Mankinds Finest - Patch options</modSettingsName>
+        <order>0</order>
+    </ModSettingsFramework.ModOptionCategoryDef>
+
+    <ModSettingsFramework.ModOptionCategoryDef>
+        <defName>BEWH_MankindsFinest_OptionsGameplay</defName>
+        <label>Gameplay</label>
+        <modSettingsName>RimDark 40k - Mankinds Finest - Patch options</modSettingsName>
+        <order>10</order>
+    </ModSettingsFramework.ModOptionCategoryDef>
+
+    <ModSettingsFramework.ModOptionCategoryDef>
+        <defName>BEWH_MankindsFinest_OptionsMaterials</defName>
+        <label>Materials</label>
+        <modSettingsName>RimDark 40k - Mankinds Finest - Patch options</modSettingsName>
+        <order>20</order>
+    </ModSettingsFramework.ModOptionCategoryDef>
+
+</Defs>

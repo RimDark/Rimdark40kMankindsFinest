@@ -2,12 +2,13 @@
 <Patch>
 
     <!-- ===== Thunder Warrior ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Restore Thunder Warriors fertility:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Restore Thunder Warriors fertility</label>
+        <tooltip>Thunder Warriors normally have reduced fertility. With this on, the proto-ossmodula gene no longer lowers their fertility. Requires a restart.</tooltip>
+        <id>BEWH_MF_RestoreFertility_ThunderWarriors</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>30</order>
         <operations>
             <li Class="PatchOperationRemove">
                 <xpath>Defs/GeneDef[defName = "BEWH_ProtoOssmodula"]/statFactors/Fertility</xpath>
@@ -16,12 +17,13 @@
     </Operation>
 
     <!-- ===== Space Marine ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Restore Space Marines fertility:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Restore Space Marines fertility</label>
+        <tooltip>Space Marines are normally sterile. With this on, the ossmodula gene no longer makes them sterile. Requires a restart.</tooltip>
+        <id>BEWH_MF_RestoreFertility_SpaceMarines</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>31</order>
         <operations>
             <li Class="PatchOperationRemove">
                 <xpath>Defs/GeneDef[defName = "BEWH_Ossmodula"]/sterilize</xpath>
@@ -30,12 +32,13 @@
     </Operation>
 
     <!-- ===== Custodes ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Restore Custodes fertility:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Restore Custodes fertility</label>
+        <tooltip>Custodes are normally sterile. With this on, the atlas morphogen gene no longer makes them sterile. Requires a restart.</tooltip>
+        <id>BEWH_MF_RestoreFertility_Custodes</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>32</order>
         <operations>
             <li Class="PatchOperationRemove">
                 <xpath>Defs/GeneDef[defName = "BEWH_AtlasMorphogen"]/sterilize</xpath>
@@ -44,12 +47,13 @@
     </Operation>
 
     <!-- ===== Primarch ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Restore Primarchs fertility:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Restore Primarchs fertility</label>
+        <tooltip>Primarchs are normally sterile. With this on, the immortis gland gene no longer makes them sterile. Requires a restart.</tooltip>
+        <id>BEWH_MF_RestoreFertility_Primarchs</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>33</order>
         <operations>
             <li Class="PatchOperationRemove">
                 <xpath>Defs/GeneDef[defName = "BEWH_ImmortisGland"]/sterilize</xpath>
@@ -58,12 +62,13 @@
     </Operation>
 
     <!-- ===== Livinsg Saint ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Restore Living Saints fertility:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Restore Living Saints fertility</label>
+        <tooltip>Living Saints are normally sterile. With this on, the being of faith gene no longer makes them sterile. Requires a restart.</tooltip>
+        <id>BEWH_MF_RestoreFertility_LivingSaints</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>34</order>
         <operations>
             <li Class="PatchOperationRemove">
                 <xpath>Defs/GeneDef[defName = "BEWH_LivingSaintBeingOfFaith"]/sterilize</xpath>

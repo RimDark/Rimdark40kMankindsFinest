@@ -2,12 +2,13 @@
 <Patch>
 
     <!-- ===== Thunder Warrior ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Force Thunder Warriors to be male:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Thunder Warriors to be male</label>
+        <tooltip>Makes every pawn with the proto-ossmodula gene male, so all Thunder Warriors are male. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceMale_ThunderWarriors</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>40</order>
         <operations>
             <li Class="PatchOperationAddModExtension">
                 <xpath>Defs/GeneDef[defName = "BEWH_ProtoOssmodula"]</xpath>
@@ -21,12 +22,13 @@
     </Operation>
 
     <!-- ===== Space Marine ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Force Space Marines to be male:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Space Marines to be male</label>
+        <tooltip>Makes every pawn with the ossmodula gene male, so all Space Marines are male. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceMale_SpaceMarines</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>41</order>
         <operations>
             <li Class="PatchOperationAddModExtension">
                 <xpath>Defs/GeneDef[defName = "BEWH_Ossmodula"]</xpath>
@@ -40,12 +42,13 @@
     </Operation>
 
     <!-- ===== Custodes ===== -->
-    <Operation Class="VEF.PatchOperationToggableSequence">
-        <enabled>False</enabled>
-        <mods>
-            <li>RimDark 40k - Mankinds Finest</li>
-        </mods>
-        <label>Force Custodes to be male:</label>
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Force Custodes to be male</label>
+        <tooltip>Makes every pawn with the atlas morphogen gene male, so all Custodes are male. Requires a restart.</tooltip>
+        <id>BEWH_MF_ForceMale_Custodes</id>
+        <category>BEWH_MankindsFinest_OptionsBodies</category>
+        <order>42</order>
         <operations>
             <li Class="PatchOperationAddModExtension">
                 <xpath>Defs/GeneDef[defName = "BEWH_AtlasMorphogen"]</xpath>

@@ -5,13 +5,15 @@
   <CultureDef>
     <defName>BEWH_ImperiumCulture</defName>
     <label>Imperium</label>
-    <description>The Emperor's finest warriors.</description>
+    <description>The culture of the Imperium of Man, a galaxy-spanning empire of countless worlds united in faith in the God-Emperor of Mankind. Its people are raised on duty, scripture and the certainty that the galaxy is full of enemies.</description>
     <iconPath>UI/Icons/Imperium/ImperiumIcon</iconPath>
-    <ideoNameMaker>BEWH_NamerIdeoImperium</ideoNameMaker>
-    <deityNameMaker>BEWH_NamerDeityImperium</deityNameMaker>
-    <deityTypeMaker>BEWH_DeityTypeMakerImperium</deityTypeMaker>
-    <leaderTitleMaker>BEWH_LeaderTitleMakerImperium</leaderTitleMaker>
-    <festivalNameMaker>BEWH_NamerRitualFestivalImperium</festivalNameMaker>
+    <pawnNameMaker>BEWH_NamerPersonImperiumMale</pawnNameMaker>
+    <pawnNameMakerFemale>BEWH_NamerPersonImperiumFemale</pawnNameMakerFemale>
+    <ideoNameMaker MayRequire="Ludeon.RimWorld.Ideology">BEWH_NamerIdeoImperium</ideoNameMaker>
+    <deityNameMaker MayRequire="Ludeon.RimWorld.Ideology">BEWH_NamerDeityImperium</deityNameMaker>
+    <deityTypeMaker MayRequire="Ludeon.RimWorld.Ideology">BEWH_DeityTypeMakerImperium</deityTypeMaker>
+    <leaderTitleMaker MayRequire="Ludeon.RimWorld.Ideology">BEWH_LeaderTitleMakerImperium</leaderTitleMaker>
+    <festivalNameMaker MayRequire="Ludeon.RimWorld.Ideology">BEWH_NamerRitualFestivalImperium</festivalNameMaker>
     <preferredWeaponClasses>
       <noble>Ultratech</noble>
       <despised>Neolithic</despised>
@@ -21,23 +23,33 @@
     </allowedPlaceTags>
     <styleItemTags>
       <li>
+        <tag>Soldier</tag>
+        <baseWeight>1</baseWeight>
+        <weightFactor>1</weightFactor>
+      </li>
+      <li>
+        <tag>HairShort</tag>
+        <baseWeight>0.5</baseWeight>
+        <weightFactor>1</weightFactor>
+      </li>
+      <li>
         <tag>Shaved</tag>
-        <baseWeight>1</baseWeight>
+        <baseWeight>0.5</baseWeight>
         <weightFactor>1</weightFactor>
       </li>
       <li>
-        <tag>Rookie</tag>
-        <baseWeight>1</baseWeight>
+        <tag>NoBeard</tag>
+        <baseWeight>10</baseWeight>
         <weightFactor>1</weightFactor>
       </li>
       <li>
-        <tag>Topdog</tag>
-        <baseWeight>1</baseWeight>
+        <tag>BeardUrban</tag>
+        <baseWeight>0.2</baseWeight>
         <weightFactor>1</weightFactor>
       </li>
       <li>
-        <tag>Recruit</tag>
-        <baseWeight>1</baseWeight>
+        <tag>MoustacheOnly</tag>
+        <baseWeight>0.1</baseWeight>
         <weightFactor>1</weightFactor>
       </li>
       <li>
