@@ -29,7 +29,7 @@ public class Genes40kMod : CoreMod
             harmony.Patch(AccessTools.Method(AccessTools.TypeByName("AlteredCarbon.Recipe_RemoveNeuralStack"), "ApplyOnPawn"), prefix: new HarmonyMethod(typeof(ManualHarmonyPatches), "StackRemovalDontTriggerPerpetual"));
         }
         
-        harmony.PatchAllUncategorized();
+        harmony.PatchAllUncategorized(typeof(Genes40kMod).Assembly);
     }
 
     private readonly ModSettingTab_GeneMain geneMainSettings = new();

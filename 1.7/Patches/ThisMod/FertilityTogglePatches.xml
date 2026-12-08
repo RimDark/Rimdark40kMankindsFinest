@@ -2,11 +2,12 @@
 <Patch>
 
     <!-- ===== Thunder Warrior ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Restore Thunder Warriors fertility</label>
         <tooltip>Thunder Warriors normally have reduced fertility. With this on, the proto-ossmodula gene no longer lowers their fertility. Requires a restart.</tooltip>
         <id>BEWH_MF_RestoreFertility_ThunderWarriors</id>
+        <legacyVefLabel>Restore Thunder Warriors fertility:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>30</order>
         <operations>
@@ -17,11 +18,12 @@
     </Operation>
 
     <!-- ===== Space Marine ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Restore Space Marines fertility</label>
         <tooltip>Space Marines are normally sterile. With this on, the ossmodula gene no longer makes them sterile. Requires a restart.</tooltip>
         <id>BEWH_MF_RestoreFertility_SpaceMarines</id>
+        <legacyVefLabel>Restore Space Marines fertility:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>31</order>
         <operations>
@@ -32,11 +34,12 @@
     </Operation>
 
     <!-- ===== Custodes ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Restore Custodes fertility</label>
         <tooltip>Custodes are normally sterile. With this on, the atlas morphogen gene no longer makes them sterile. Requires a restart.</tooltip>
         <id>BEWH_MF_RestoreFertility_Custodes</id>
+        <legacyVefLabel>Restore Custodes fertility:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>32</order>
         <operations>
@@ -47,11 +50,12 @@
     </Operation>
 
     <!-- ===== Primarch ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Restore Primarchs fertility</label>
         <tooltip>Primarchs are normally sterile. With this on, the immortis gland gene no longer makes them sterile. Requires a restart.</tooltip>
         <id>BEWH_MF_RestoreFertility_Primarchs</id>
+        <legacyVefLabel>Restore Primarchs fertility:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>33</order>
         <operations>
@@ -62,11 +66,12 @@
     </Operation>
 
     <!-- ===== Livinsg Saint ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Restore Living Saints fertility</label>
         <tooltip>Living Saints are normally sterile. With this on, the being of faith gene no longer makes them sterile. Requires a restart.</tooltip>
         <id>BEWH_MF_RestoreFertility_LivingSaints</id>
+        <legacyVefLabel>Restore Living Saints fertility:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>34</order>
         <operations>

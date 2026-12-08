@@ -2,11 +2,12 @@
 <Patch>
     <!-- ===== MOD OPTION ===== -->
 
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Remove gene size increase</label>
         <tooltip>Removes the body size increase from the ossmodula, magnificat, atlas morphogen and immortis gland genes, so pawns with those genes stay the size of a baseline human. Requires a restart.</tooltip>
         <id>BEWH_MF_RemoveGeneSizeIncrease</id>
+        <legacyVefLabel>Remove Gene Size Increase:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>10</order>
         <operations>

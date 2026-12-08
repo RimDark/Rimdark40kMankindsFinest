@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Reduce psyker mood debuff</label>
         <tooltip>Halves the mood penalty psykers get from their psyker level: -1 for Iota, -2 for Epsilon, -4 for Delta, -7 for Beta and -11 for Alpha, instead of -2, -4, -8, -14 and -22. Requires a restart.</tooltip>
         <id>BEWH_MF_ReducePsykerMoodDebuff</id>
+        <legacyVefLabel>Reduce psyker mood debuff:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsGameplay</category>
         <order>10</order>
         <operations>

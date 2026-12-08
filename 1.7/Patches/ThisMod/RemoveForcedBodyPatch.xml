@@ -2,11 +2,12 @@
 <Patch>
 
     <!-- ===== Thunder Warrior ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Disable Thunder Warriors forced body type</label>
         <tooltip>The proto-ossmodula gene normally gives Thunder Warriors the hulk body type. With this on, they keep their own body type. Requires a restart.</tooltip>
         <id>BEWH_MF_NoForcedBodyType_ThunderWarriors</id>
+        <legacyVefLabel>Disable Thunder Warriors forced body type:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>20</order>
         <operations>
@@ -17,11 +18,12 @@
     </Operation>
 
     <!-- ===== Space Marine ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Disable Space Marines forced body type</label>
         <tooltip>The ossmodula gene normally gives Space Marines the hulk body type. With this on, they keep their own body type. Requires a restart.</tooltip>
         <id>BEWH_MF_NoForcedBodyType_SpaceMarines</id>
+        <legacyVefLabel>Disable Space Marines forced body type:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>21</order>
         <operations>
@@ -32,11 +34,12 @@
     </Operation>
 
     <!-- ===== Custodes ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Disable Custodes forced body type</label>
         <tooltip>The atlas morphogen gene normally gives Custodes the hulk body type. With this on, they keep their own body type. Requires a restart.</tooltip>
         <id>BEWH_MF_NoForcedBodyType_Custodes</id>
+        <legacyVefLabel>Disable Custodes forced body type:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>22</order>
         <operations>
@@ -47,11 +50,12 @@
     </Operation>
 
     <!-- ===== Primarch ===== -->
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Disable Primarchs forced body type</label>
         <tooltip>The immortis gland gene normally gives Primarchs the hulk body type. With this on, they keep their own body type. Requires a restart.</tooltip>
         <id>BEWH_MF_NoForcedBodyType_Primarchs</id>
+        <legacyVefLabel>Disable Primarchs forced body type:</legacyVefLabel>
         <category>BEWH_MankindsFinest_OptionsBodies</category>
         <order>23</order>
         <operations>
