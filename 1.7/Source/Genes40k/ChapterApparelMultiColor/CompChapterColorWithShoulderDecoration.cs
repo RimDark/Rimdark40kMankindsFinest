@@ -228,7 +228,7 @@ public class CompChapterColorWithShoulderDecoration : CompChapterColor
         flipShoulderIcons = false;
         followRank = true;
 
-        var settings = ModSettings;
+        var settings = UsePlayerColours ? ModSettings : null;
         SetChapterIcon(settings?.CurrentlySelectedPreset?.relatedChapterIcon);
         if (settings?.chapterShoulderIconColor != null && ChapterIcon is { colourable: true })
         {

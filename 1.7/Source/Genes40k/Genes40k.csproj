@@ -150,6 +150,7 @@
     <Compile Include="HarmonyPatches\HarmonyPatch_OffworldMarineMimicPlayerRelation.cs" />
     <Compile Include="HarmonyPatches\HarmonyPatch_PerpetualCorpseNoDestroy.cs" />
     <Compile Include="HarmonyPatches\HarmonyPatch_PerpetualNoDestroy.cs" />
+    <Compile Include="HarmonyPatches\HarmonyPatch_PerpetualNoTaintedApparel.cs" />
     <Compile Include="HarmonyPatches\HarmonyPatch_ProgenoidGlandProgress.cs" />
     <Compile Include="HarmonyPatches\HarmonyPatch_NaturalBirthPerpetual.cs" />
     <Compile Include="HarmonyPatches\HarmonyPatch_ReactToMelee.cs" />

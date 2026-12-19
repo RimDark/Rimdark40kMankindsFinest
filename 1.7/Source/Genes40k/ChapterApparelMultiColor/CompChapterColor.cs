@@ -10,9 +10,31 @@ public class CompChapterColor : CompMultiColor
     private Genes40kModSettings modSettings = null;
     protected Genes40kModSettings ModSettings => modSettings ??= LoadedModManager.GetMod<Genes40kMod>().GetSettings<Genes40kModSettings>();
     
+    //Armor generated onto a pawn outside the player's faction stays unpainted unless a chapter is applied to it.
+    private bool skipPlayerColours;
+    protected bool UsePlayerColours => !skipPlayerColours;
+
+    public override void Notify_Equipped(Pawn pawn)
+    {
+        skipPlayerColours = !InitialSet && pawn.Faction is not { IsPlayer: true };
+        try
+        {
+            base.Notify_Equipped(pawn);
+        }
+        finally
+        {
+            skipPlayerColours = false;
+        }
+    }
+
     public override void InitialColors()
     {
         base.InitialColors();
+        if (!UsePlayerColours)
+        {
+            return;
+        }
+
         DrawColor = ModSettings?.chapterColorOne ?? DrawColor;
         DrawColorTwo = ModSettings?.chapterColorTwo ?? DrawColorTwo;
         DrawColorThree = ModSettings?.chapterColorThree ?? DrawColorThree;
