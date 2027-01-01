@@ -22,6 +22,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkVIIPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_Deco_MkVIIApothecaryTabard>
                 <flipped>false</flipped>
                 <colour>(162, 54, 39)</colour>
@@ -40,6 +44,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkXPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_Deco_MkXApothecaryTabard>
                 <flipped>false</flipped>
                 <colour>(162, 54, 39)</colour>
@@ -102,6 +110,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkVIIPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_IronHalo_1>
                 <flipped>false</flipped>
                 <colour>(240,176,29)</colour>
@@ -130,6 +142,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkXPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_IronHalo_1>
                 <flipped>false</flipped>
                 <colour>(240,176,29)</colour>
@@ -192,6 +208,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkVIIPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_Deco_Rondel2>
                 <flipped>false</flipped>
             </BEWH_Deco_Rondel2>
@@ -218,6 +238,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkXPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_Deco_Rondel2>
                 <flipped>false</flipped>
                 <colourTwo>(160, 158, 137)</colourTwo>
@@ -283,6 +307,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkXPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_DecoDWatchPauldron>
                 <flipped>false</flipped>
 
@@ -328,6 +356,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkXPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_Deco_ShoulderDrape2>
                 <flipped>false</flipped>
                 <colour>(104,24,33)</colour>
@@ -387,6 +419,10 @@ Apothecary red: (162, 54, 39)
             <li>BEWH_MkXPowerArmor</li>
         </appliesTo>
         <presetData>
+            <BEWH_Deco_ChestAquila>
+                <flipped>false</flipped>
+                <colour>(240,176,29)</colour>
+            </BEWH_Deco_ChestAquila>
             <BEWH_Deco_HonourCords_1>
                 <flipped>false</flipped>
                 <colour>(104,24,33)</colour>
